@@ -1,10 +1,13 @@
 Felipe Jardanovski:
 
+
 Pedro Nomura:
 
 Estudante - Universidade Presbiteriana Mackenzie: 2022-2025
 
+
 Victor Vaglieri:
+
 
 Proposta do Projeto:
 
