@@ -24,7 +24,7 @@ Resumo:
 
 Sou um estudante de Ciência da Computação e entusiasta pela Inteligência Artificial com um forte interesse de criar e aprimorar soluções de obstáculos de diversas áreas. Minha jornada acadêmica tem sido aprimorada por cursos relacionados a programação, segurança da informação e gerenciamento de dados, onde adquiri conhecimentos sólidos em logica e em algoritmos. Estou constantemente em atualização com as últimas mudanças e evoluções da área, com o avanço da IA e a criação de sistemas inteligentes que impulsionem a inovação. Quero crescer na área e contribuir para a evolução da tecnologia de IA e sua possível integração nos processos já existentes.
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Proposta do Projeto:
 
 Uma locadora de carros em que um cliente, pelo site/aplicativo, pode fazer reservas de carros e gerenciar seus pedidos. Outro ator do modelo é o funcionário que verifica a retirada e devolução dos carros. Por último a própria locadora, que gerencia os carros e os funcionários, incluindo a manutenção da frota de veículos.
