@@ -2,7 +2,7 @@ Felipe Jardanovski:
 
 
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Pedro Nomura:
 
 Contato: pedronp204@gmail.com
@@ -13,7 +13,7 @@ Sobre:
 
 Sou um estudante de Ciência da Computação da Universidade Mackenzie sempre buscando me aprimorar. Por estar sempre aprendendo sobre novas tecnologias, técnicas, ou buscando desafios e problemas, meu conhecimento está sempre melhorando. Eu tenho uma paixão por programar e busco um lugar onde eu possa utilizar meu conhecimento para desenvolver inovações e minhas habilidades possam melhorar ainda mais, já que é necessário sempre se manter atualizado no mundo da tecnologia.
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Victor Vaglieri:
 
 E-mail: victor_vglr@hotmail.com
