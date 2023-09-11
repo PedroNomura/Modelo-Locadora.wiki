@@ -1,6 +1,7 @@
 Felipe Jardanovski:
 
 E-mail: fellipejarda@gmail.com
+
 Educação: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie 2021-2024
 
 
