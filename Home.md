@@ -1,5 +1,9 @@
 Felipe Jardanovski:
 
+E-mail: fellipejarda@gmail.com
+Educação: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie
+2021-2024
+Sou um entusiasta na área de redes e infraestrutura, ou seja, tudo relacionado a servidores, endereçamento IP infraestrutura entre outros. Claro que o curso de ciência da computação abriu os meus olhos para outras partes da computação, como o funcionamento de um sistema operacional, programação com algumas linguagens como C, Python, Assembly. Quero ter um enfoque nas inteligências artificiais e como isso mudou a interação entre máquina e humano.
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
