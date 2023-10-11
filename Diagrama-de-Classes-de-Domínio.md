@@ -1,1 +1,1 @@
-![ssssssssssssss](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/ea0abdf8-39a4-4cd0-85bf-90ee4e4d17bb)
+![DiagramaClassesLocadora drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/86d7cda0-70b1-450d-9685-f890d98a7f40)
