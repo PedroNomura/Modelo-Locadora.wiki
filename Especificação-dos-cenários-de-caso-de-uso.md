@@ -14,7 +14,8 @@
 
 **Fellipe Jardanovski - 42129265**
 
-
+![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/bdafc376-b641-40f3-85e4-27a2fc738b26)
+![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/46b7f028-294b-4889-96fb-ea54a4601fb0)
 
 ***
 
