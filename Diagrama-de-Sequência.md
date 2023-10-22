@@ -1,2 +1,12 @@
-Victor Vaglieri de Oliveira
+**Pedro Nomura Picchioni - 32229038**
+
+***
+
+**Victor Vaglieri de Oliveira - 32211521**
+
 ![Imagem do WhatsApp de 2023-10-21 à(s) 09 42 42_d0a24d0c](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/fe10beae-9ec5-47ea-bb8c-09569256cd5c)
+
+***
+
+**Fellipe Jardanovski - 42129265**
+
