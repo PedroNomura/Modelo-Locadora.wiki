@@ -12,3 +12,4 @@
 
 **Fellipe Jardanovski - 42129265**
 
+![WhatsApp Image 2023-10-22 at 14 23 08](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/ba2e005e-d8ad-4a7f-81f3-85b34f260518)
