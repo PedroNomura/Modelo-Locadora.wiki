@@ -1,6 +1,6 @@
 **Pedro Nomura Picchioni - 32229038**
 
-![DiagramaDeSequencia1 drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/22eaff00-4335-4154-9122-edda410028b9)
+![DiagramaDeSequenciaCorrecao drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/f013ad60-cefc-42c7-9cf8-813b390402fe)
 
 ***
 
