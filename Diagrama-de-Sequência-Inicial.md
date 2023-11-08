@@ -2,7 +2,7 @@
 
 altera Pedido
 
-![DiagramaDeSequenciaCorrecao drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/f013ad60-cefc-42c7-9cf8-813b390402fe)
+![DiagramaDeSequencia drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/0e185175-c342-4c73-a969-36f6252f2ab6)
 
 ***
 
