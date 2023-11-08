@@ -1,14 +1,19 @@
-**Pedro Nomura Picchioni - 32229038**
+# **Pedro Nomura Picchioni - 32229038**
+
+Altera Pedido
+
 
 ***
 
-**Victor Vaglieri de Oliveira - 32211521**
+# **Victor Vaglieri de Oliveira - 32211521**
+
+alugar Carro
 
 ![aoa drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/96d5518f-35ef-4146-91b1-d6cc10c5450d)
 
 ***
 
-**Fellipe Jardanovski - 42129265**
+# **Fellipe Jardanovski - 42129265**
 
-
+cancelar Pedido
 
