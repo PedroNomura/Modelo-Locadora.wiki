@@ -6,7 +6,7 @@
 
 **Victor Vaglieri de Oliveira - 32211521**
 
-![Imagem do WhatsApp de 2023-10-21 à(s) 09 42 42_d0a24d0c](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/fe10beae-9ec5-47ea-bb8c-09569256cd5c)
+![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/04eadfaa-8c64-4445-9a6d-3cedaac0fd50)
 
 ***
 
