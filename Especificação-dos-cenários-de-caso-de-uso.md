@@ -8,7 +8,7 @@
 # **Victor Vaglieri de Oliveira - 32211521**
 
 ![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/dc4ad8e7-894b-4eaf-910f-bd4d12c1739a)
-![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/6e486521-ef42-4ba9-9690-414593745c72)
+![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/5d9f60ae-a4b8-42da-9fd7-d1e635bb9aca)
 
 
 ***
