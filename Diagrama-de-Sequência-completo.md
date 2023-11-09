@@ -2,6 +2,7 @@
 # **Pedro Nomura Picchioni - 32229038**
 
 Altera Pedido
+![FinalDiagramaDeSequencia drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/bb8b2f9f-be62-42a8-8104-85ce69680044)
 
 
 ***
