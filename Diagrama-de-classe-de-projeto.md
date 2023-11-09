@@ -11,13 +11,13 @@ alugar Carro
 
 meu
 
-![aoaoaoa drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/2b08585b-cf10-454b-bdfc-bc8f5886e723)
+![1 drawio (2)](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/20a4f153-8f51-4345-9b1a-f0f47eb55cbf)
 
 OU ESSE
 
 prof
 
-![dddddddddddddddddddddddddddd drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c3466809-5912-4483-aaf6-215f9eead07a)
+![2 drawio (2)](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/6144eb19-ba86-404b-9ab5-b33286dc54ee)
 
 
 ***
