@@ -4,6 +4,7 @@
 (recomendado abrir clicando com o botão direito do mouse e escolhendo a opção "abrir imagem num novo separador" ou "abrir a imagem em uma nova guia")
 
 Altera Pedido
+
 ![FinalDiagramaDeSequencia drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/bb8b2f9f-be62-42a8-8104-85ce69680044)
 
 
@@ -13,7 +14,7 @@ Altera Pedido
 
 alugar Carro 
 
-![dadadada drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/5ac49062-a4a5-4824-b768-0e3728fcc2b2)
+![sasasasas drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/ad5ad426-e00a-45f1-b0f2-b5c39807efcb)
 
 
 ***
