@@ -9,21 +9,17 @@ altera Pedido
 
 alugar Carro
 
-chat
-
-![classe de projeto drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c9f0ad87-e616-46c4-9bb3-5c32f793404e)
-
-OU ESSE
 
 meu
 
-![meudues drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/fec9b239-2a11-4664-9ead-9c413ddd3ad8)
+![asasasasasas drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/14216cf3-31ca-40e4-83f9-f7461d950ccb)
+
 
 OU ESSE
 
 prof
 
-![asasas drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/e1838752-c05f-4dbe-864d-b182fb7c4fed)
+![dddddddddddddddd drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/f661d656-abb5-4d7e-b293-e999f4732d56)
 
 
 ***
