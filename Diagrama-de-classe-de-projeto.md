@@ -9,7 +9,8 @@ altera Pedido
 
 alugar Carro
 
-![meudues drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/7d36acd8-b733-47fe-ba76-e3b3cad53041)
+![classe de projeto drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c9f0ad87-e616-46c4-9bb3-5c32f793404e)
+
 
 ***
 
