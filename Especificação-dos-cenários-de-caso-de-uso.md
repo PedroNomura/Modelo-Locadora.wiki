@@ -4,9 +4,6 @@
 ![image](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/1a67edf7-375c-42f0-8c92-9e07c826eaa0)
 ![image](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/73be4233-9f49-4f04-9ff2-7e2fe27a57aa)
 ![image](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/a920853b-3837-4c39-8a00-fbec470675cc)
-teste
-![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/cb8e83cf-a600-43a2-b249-d09f18f3af41)
-![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/918ec535-eae7-43d6-820e-23e71b77f1e8)
 
 ***
 
