@@ -1,20 +1,19 @@
 # **Pedro Nomura Picchioni - 32229038**
 
+altera Pedido
+
 
 ***
 
 # **Victor Vaglieri de Oliveira - 32211521**
 
+alugar Carro
+
+![meudues drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/7d36acd8-b733-47fe-ba76-e3b3cad53041)
 
 ***
 
 # **Fellipe Jardanovski - 42129265**
 
-
-***
-
-**Regras de Negócio Casos de Uso**
-
-![image](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/f31c12c3-f46a-4eef-ac9e-bda26fc94b38)
-
+cancelar Pedido
 
