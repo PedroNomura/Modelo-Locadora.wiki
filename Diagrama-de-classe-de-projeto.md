@@ -9,17 +9,15 @@ altera Pedido
 
 alugar Carro
 
-
 meu
 
-![asasasasasas drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/14216cf3-31ca-40e4-83f9-f7461d950ccb)
-
+![aoaoaoa drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/2b08585b-cf10-454b-bdfc-bc8f5886e723)
 
 OU ESSE
 
 prof
 
-![dddddddddddddddd drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/f661d656-abb5-4d7e-b293-e999f4732d56)
+![dddddddddddddddddddddddddddd drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c3466809-5912-4483-aaf6-215f9eead07a)
 
 
 ***
