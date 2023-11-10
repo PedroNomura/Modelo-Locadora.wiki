@@ -1,6 +1,7 @@
 # **Pedro Nomura Picchioni - 32229038**
 
 altera Pedido
+![ClassesDeProjeto drawio](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/ec2afa12-c51b-46ca-a537-f51c9c60da26)
 
 
 ***
