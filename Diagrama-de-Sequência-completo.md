@@ -22,4 +22,4 @@ alugar Carro
 
 cancelar Pedido
 
-![DiagramaSequenciaCompleto](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c288fc9d-12ef-4dd3-abbd-a057f91b1490)
+![Diagrama3](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/edf18f0e-de2c-4328-a139-84720e9fb57f)
