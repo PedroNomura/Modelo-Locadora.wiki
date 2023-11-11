@@ -18,4 +18,4 @@ alugar Carro
 
 cancelar Pedido
 
-![WhatsApp Image 2023-10-22 at 14 23 08](https://github.com/PedroNomura/Modelo-Locadora/assets/110983994/ba2e005e-d8ad-4a7f-81f3-85b34f260518)
+![DiagramaCancelar2](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/206a0955-47c8-449c-9a86-8df531822326)
