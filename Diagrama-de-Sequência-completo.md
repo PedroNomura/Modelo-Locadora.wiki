@@ -20,7 +20,6 @@ alugar Carro
 
 # **Fellipe Jardanovski - 42129265**
 
-![DiagramaSequenciaCompleto](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c288fc9d-12ef-4dd3-abbd-a057f91b1490)
-
 cancelar Pedido
 
+![DiagramaSequenciaCompleto](https://github.com/PedroNomura/Modelo-Locadora/assets/127432508/c288fc9d-12ef-4dd3-abbd-a057f91b1490)
